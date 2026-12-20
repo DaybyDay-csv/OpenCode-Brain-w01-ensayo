@@ -1,2 +1,3 @@
-# OpenCode-Brain-w01-ensayo
-Repositorio desechable de pruebas sintéticas W01 de OpenCode Brain; sin datos de producción
+# Ensayo W01
+
+Repositorio privado desechable para pruebas sintéticas. No contiene datos de clientes, credenciales ni historial de OpenCode Brain. No utilizar como memoria real.
