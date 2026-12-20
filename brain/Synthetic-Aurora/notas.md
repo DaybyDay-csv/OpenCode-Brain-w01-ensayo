@@ -1,3 +1,1 @@
-# Notas
-Línea uno
-Línea dos
+Cambio externo sintético
