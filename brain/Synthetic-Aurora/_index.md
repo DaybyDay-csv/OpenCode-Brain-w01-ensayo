@@ -1,4 +1,4 @@
 # Aurora
-Estado: sin comprobar
+Estado: aprobado
 Nota: base
 Pendiente: nada
